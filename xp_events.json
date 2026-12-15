@@ -3,6 +3,12 @@
     {
       "name": "2X DOUBLE XP",
       "multiplier": 2,
+      "startUtc": "2026-12-15 00:35",
+      "endUtc": "2026-12-15 01:00"
+    },
+    {
+      "name": "2X DOUBLE XP",
+      "multiplier": 2,
       "startUtc": "2026-12-18 17:00",
       "endUtc": "2026-12-20 17:00"
     }
